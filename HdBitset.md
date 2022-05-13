@@ -4,11 +4,11 @@ Each hdbitset is designed to run on a single thread, regardless of whether OpenM
 ## MPI and OpenMP
 The system is designed so that each thread can create its own random generator (see the randengine class), seed it, and use it for each hdbitset on that thread.
 
-## Examples
+# Examples
 1. An OpenMP implementation of a "lottery" system trying to guess a random hdbitset in parallel.
 2. An OpenMP + Open MPI implementation of the lottery. See the main file for the mpirun command line.
 
-## Plans for further development
+# Plans for further development
 * Single Instance Storage for a larger number of hdbitsets
 * MPI buffer preparator which converts a shared pointer of a hdbitset into an MPI buffer and back
 
